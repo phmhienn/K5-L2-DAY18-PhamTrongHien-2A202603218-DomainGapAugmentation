@@ -1,0 +1,14 @@
+{
+  "note": "Thêm lật ngang vào cấu hình 100 ảnh synthetic để đánh giá augmentation đơn giản.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
